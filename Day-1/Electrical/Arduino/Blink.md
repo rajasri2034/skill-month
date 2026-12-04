@@ -13,4 +13,4 @@ void loop() {
   delay(1000);                 // Wait for 1000 milliseconds (1 second)
 }
 
-//This is a arduino code
+//This is a arduino code 
